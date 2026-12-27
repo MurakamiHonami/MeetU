@@ -242,5 +242,7 @@ just deploy-staging-backend
 - [ADR-001](./ADR-001.md) — アーキテクチャ
 - [ADR-002](./ADR-002.md) — 認証
 - [ADR-003](./ADR-003.md) — フロント配信
+- [ADR-004](./ADR-004.md) — N:N 環状交換の移動距離考慮経路探索（Proposed）
+- [ADR-005](./ADR-005.md) — 画像タグ推定とタグ検索のベクトル化（Accepted・フェーズ1のみ実装済み）
 
 旧設計書: [archive/design-legacy.md](./archive/design-legacy.md)

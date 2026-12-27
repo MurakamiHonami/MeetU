@@ -44,7 +44,7 @@ backend/src/
 frontend/src/
   app/ pages/ widgets/ features/ entities/ shared/
 docs/
-  ADR-001.md  ADR-002.md  ADR-003.md  dev-setup.md
+  ADR-001.md  ADR-002.md  ADR-003.md  ADR-004.md  ADR-005.md  dev-setup.md
 justfile
 Dockerfile
 docker-compose.yml
